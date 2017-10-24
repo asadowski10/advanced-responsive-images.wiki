@@ -1,1 +1,3 @@
-Welcome to the advanced-responsive-images wiki!
+Welcome to the Advanced Responsive Images wiki!
+
+Here you find information that we consider important to the functionality of the ARI plugin for WordPress.
