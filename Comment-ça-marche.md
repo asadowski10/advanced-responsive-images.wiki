@@ -50,7 +50,7 @@ Le second fichier est celui contenant l'ensemble des informations pour une locat
 ]
 ```
 
-**ad-square** = nom de la location qui sera utilisée dans le thème
-**srcsets** = liste des tailles d'images pour constituer le responsive image
-**default_img** = image par défaut si aucune contribution faite dans le back office
-**img_base** = taille d'image minimale pour l'affichage sans JS
+* **ad-square** = nom de la location qui sera utilisée dans le thème
+* **srcsets** = liste des tailles d'images pour constituer le responsive image
+* **default_img** = image par défaut si aucune contribution faite dans le back office
+* **img_base** = taille d'image minimale pour l'affichage sans JS
