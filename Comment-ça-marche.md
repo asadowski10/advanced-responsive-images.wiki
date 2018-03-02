@@ -6,23 +6,19 @@ Cela se transcrit par deux fichiers JSON se situant dans le thème ( /assets/con
 Le premier fichier est celui contenant toutes les tailles d'images que le theme aura besoin : `image-sizes.json`
 
 ```js
-[
-	{
-		"small":[],
-		"img-300-200":
-			{
-				"width":"300",
-				"height":"200",
-				"crop":true
-			},
-		"img-600-100":
-			{
-				"width":"600",
-				"height":"100",
-				"crop":true
-			},
-	}
-]
+[{
+    "small": [],
+    "img-300-200": {
+        "width": "300",
+        "height": "200",
+        "crop": true
+    },
+    "img-600-100": {
+        "width": "600",
+        "height": "100",
+        "crop": true
+    },
+}]
 ```
 
 Le second fichier est celui contenant l'ensemble des informations pour une location : `images-locations.json`
