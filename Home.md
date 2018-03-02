@@ -1,6 +1,6 @@
-Welcome to the Advanced Responsive Images wiki!
+Bienvenue sur le wiki du plugin Advanced Responsive Images aka ARI!
 
-Here you find information that we consider important to the functionality of the ARI plugin for WordPress.
+Vous trouverez ici des informations que je considère comme importantes pour faire fonctionner le plugin.
 
 1. [[What is it]]
 1. [[Comment ça marche]]
