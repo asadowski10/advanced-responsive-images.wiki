@@ -24,3 +24,33 @@ Le premier fichier est celui contenant toutes les tailles d'images que le theme 
 	}
 ]
 ```
+
+Le second fichier est celui contenant l'ensemble des informations pour une location : `images-locations.json`
+
+```js
+[
+  {
+    "ad-square": [
+      {
+        "srcsets": [
+          {
+          	"srcset" : "",
+            "size": "img-350-292"
+          },
+          {
+          	"srcset" : "2x",
+            "size": "img-700-584"
+          }
+        ],
+        "default_img": "thumb-350-292.jpg",
+        "img_base": "img-300-250"
+      }
+    ]
+  }
+]
+```
+
+**ad-square** = nom de la location qui sera utilisée dans le thème
+**srcsets** = liste des tailles d'images pour constituer le responsive image
+**default_img** = image par défaut si aucune contribution faite dans le back office
+**img_base** = taille d'image minimale pour l'affichage sans JS
