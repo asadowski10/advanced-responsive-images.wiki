@@ -5,7 +5,7 @@ Vous trouverez ici des informations que je considère comme importantes pour fai
 Généralités:
 
 1. [[Qu'en est il ?]]
-1. [[Comment ça marche]]
+1. [[Principe général]]
 1. [[Installation]]
 
 Modes:
