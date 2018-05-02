@@ -32,7 +32,8 @@
         "height": "1090",
         "crop": true
     },
-}]```
+}]
+```
 
 * Fichier locations.json
 [
