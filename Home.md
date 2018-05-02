@@ -8,6 +8,7 @@ Généralités:
 1. [[Comment ça marche]]
 1. [[Installation]]
 1. [[Implémentation back]]
+1. [[Implémentation front]]
 
 Modes:
 
