@@ -36,7 +36,7 @@
 ```
 
 * Fichier locations.json
-[
+```js[
   {
     "entry-article": [
       {
@@ -56,8 +56,11 @@
     ]
   }
 ]
-
+```
 * Fichier default-picture.tpl
+
+Au même niveau que le dossier conf-img, il faudra créer un dossier /tpl/ dans lequel vous allez y insérer vos différents templates ci-dessous.
+Le premier est le template générique default-picture.tpl qui va définir la structure générale de vos images. Il est important au bon fonctionnement de ce mode.
 
 ```html
 <noscript>
@@ -73,6 +76,14 @@
     <img %%srcgif%% %%attributes%%/>
 </picture>
 ```
+Variables : 
+
+- %%data-location%% : applique un commentaire html pour donner l'information sur la location donnée pour l'image
+- %%default_img%% : WordPress génère une image dont la taille est définie par l'attribut "img_base" pour la location donnée en mode NO JS
+- %%attributes%% : génère les balises alt et class de l'image
+- %%srcgif%% : applique le markup src suivant 'src="' . ARI_PIXEL . '"' // ARI_PIXEL est une constante correspondant à un pixel transparent 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
+- %%sources%% : remplace le contenu de la location définie ci-dessous
+
 # Fichier pour une location
 
 Dans l'exemple tout en haut, nous avons nommé notre location "entry-article", de ce fait, il faudra créer un fichier entry-article.tpl au même niveau que le fichier default-picture.tpl afin d'y renseigner vos sources en fonction de vos breakpoints.
