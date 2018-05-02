@@ -1,3 +1,5 @@
+//TODO Description du picture element lazyload
+
 ```html
 <noscript>
     <!-- data-location="entry-article" -->
