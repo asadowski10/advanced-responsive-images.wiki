@@ -16,7 +16,7 @@
     <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" class="lazyload article__img" alt=""/>
 </picture>
 ```
-# Mise en place
+# Fichiers de base
 
 * Fichier image-sizes.json
 * Fichier locations.json
@@ -36,4 +36,8 @@
     <img %%srcgif%% %%attributes%%/>
 </picture>
 ```
+# Fichier pour une location
 
+```html
+<source data-srcset="%%img-965-545%%, %%img-1930-1090%% 2x" %%srcset%% />
+```
