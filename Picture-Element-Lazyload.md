@@ -18,47 +18,7 @@
 ```
 # Fichiers de base
 
-* Fichier image-sizes.json
-
-```js
-[{
-    "small": [],
-    "img-965-545": {
-        "width": "965",
-        "height": "545",
-        "crop": true
-    },
-    "img-1930-1090": {
-        "width": "1930",
-        "height": "1090",
-        "crop": true
-    },
-}]
-```
-
-* Fichier locations.json
-```js
-[
-  {
-    "entry-article": [
-      {
-        "srcsets": [
-          {
-            "srcset" : "",
-            "size": "img-965-545"
-          },
-          {
-            "srcset" : "2x",
-            "size": "img-1930-1090"
-          }
-        ],
-        "default_img": "thumb-965-545.jpg",
-        "img_base": "img-965-545"
-      }
-    ]
-  }
-]
-```
+* Mise en place des principes généraux : https://github.com/asadowski10/advanced-responsive-images/wiki/Principe-g%C3%A9n%C3%A9ral
 * Fichier default-picture.tpl
 
 Au même niveau que le dossier conf-img, il faudra créer un dossier /tpl/ dans lequel vous allez y insérer vos différents templates ci-dessous.
