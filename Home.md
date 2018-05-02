@@ -13,7 +13,7 @@ Modes:
 
 1. [[Lazysize]]
 1. [[Picture]]
-1. [[Picture Lazyload]]
+1. [[Picture Element Lazyload]]
 
 Etendre:
 
