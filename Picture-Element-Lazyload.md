@@ -19,7 +19,43 @@
 # Fichiers de base
 
 * Fichier image-sizes.json
+
+```js[{
+    "small": [],
+    "img-965-545": {
+        "width": "965",
+        "height": "545",
+        "crop": true
+    },
+    "img-1930-1090": {
+        "width": "1930",
+        "height": "1090",
+        "crop": true
+    },
+}]```
+
 * Fichier locations.json
+[
+  {
+    "entry-article": [
+      {
+        "srcsets": [
+          {
+            "srcset" : "",
+            "size": "img-965-545"
+          },
+          {
+            "srcset" : "2x",
+            "size": "img-1930-1090"
+          }
+        ],
+        "default_img": "thumb-965-545.jpg",
+        "img_base": "img-965-545"
+      }
+    ]
+  }
+]
+
 * Fichier default-picture.tpl
 
 ```html
@@ -38,6 +74,14 @@
 ```
 # Fichier pour une location
 
+Dans l'exemple tout en haut, nous avons nommé notre location "entry-article", de ce fait, il faudra créer un fichier entry-article.tpl au même niveau que le fichier default-picture.tpl afin d'y renseigner vos sources en fonction de vos breakpoints.
+
 ```html
 <source data-srcset="%%img-965-545%%, %%img-1930-1090%% 2x" %%srcset%% />
+```
+La variable %%img-965-545%% correspond à celle replie dans votre fichier locations.json mais également va vérifier que la taille a été déclarée dans image-sizes.json. Si tout est bon alors WordPress viendra générer l'image à la taille demandée et nous pourrons remplacer la variable par l'URL voulue. Il en va de même avec la variable %%img-1930-1090%%
+
+La variable %%srcset%% sera remplacée par le markup HTML suivant : 
+```html
+'srcset="' . ARI_PIXEL . '"' // ARI_PIXEL est une constante correspondant à un pixel transparent 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
 ```
