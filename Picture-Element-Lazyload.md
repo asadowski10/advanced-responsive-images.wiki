@@ -20,7 +20,8 @@
 
 * Fichier image-sizes.json
 
-```js[{
+```js
+[{
     "small": [],
     "img-965-545": {
         "width": "965",
@@ -36,7 +37,8 @@
 ```
 
 * Fichier locations.json
-```js[
+```js
+[
   {
     "entry-article": [
       {
