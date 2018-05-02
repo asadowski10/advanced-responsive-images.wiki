@@ -1,3 +1,5 @@
+# Description
+
 //TODO Description du picture element lazyload
 
 ```html
@@ -14,3 +16,24 @@
     <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" class="lazyload article__img" alt=""/>
 </picture>
 ```
+# Mise en place
+
+* Fichier image-sizes.json
+* Fichier locations.json
+* Fichier default-picture.tpl
+
+```html
+<noscript>
+    %%data-location%%
+    <img src="%%default_img%%" %%attributes%% />
+</noscript>
+<picture>
+    <!--[if IE 9]><video style="display: none"><![endif]-->
+
+    %%sources%%
+
+    <!--[if IE 9]></video><![endif]-->
+    <img %%srcgif%% %%attributes%%/>
+</picture>
+```
+
