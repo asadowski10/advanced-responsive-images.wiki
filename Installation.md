@@ -7,5 +7,8 @@ Vous pouvez également passer par le back office de WordPress en uploadant le zi
 Il ne vous reste plus qu'à activer l'extension est c'est parti !
 
 ## Composer
-Ajouter une source de référentiel: {"type": "vcs", "url": "https://github.com/asadowski10/advanced-responsive-images/"}.
+Ajouter une source de référentiel: 
+```js 
+{"type": "vcs", "url": "https://github.com/asadowski10/advanced-responsive-images/"}
+```
 Inclure "asadowski10/advanced-responsive-images": "dev-master" dans votre fichier composer pour récupérer les derniers commits du master ou alors un tag.
