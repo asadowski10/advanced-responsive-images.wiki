@@ -18,3 +18,8 @@ Modes:
 Etendre:
 
 1. [[Constantes]]
+
+Comptabilité autres plugins :
+
+1. [[BFF]]
+1. [[WP THUMB]]
