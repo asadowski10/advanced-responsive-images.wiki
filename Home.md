@@ -7,6 +7,7 @@ Généralités:
 1. [[Installation]]
 1. [[Description]]
 1. [[Principe général]]
+1. [[Usage]]
 
 Modes:
 
