@@ -1,7 +1,7 @@
 # 1 - Constantes
 
 ## ARI_JSON_DIR
-```html
+```php
 define( 'ARI_JSON_DIR', get_template_directory() . '/src/conf-img/' );
 ```
 # 2 - Filtres
