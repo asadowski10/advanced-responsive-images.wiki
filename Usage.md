@@ -10,8 +10,16 @@
 # Autres images 
 Si vous récupéré un ID d'une image qui n'est pas forcément celle à la UNE ou autre vous devez utiliser cette fonction
 
+Avant WP 5.6 && ARI 3.1.0
 ```php
 <?php echo bea_get_attachment_image( $background_img, 'thumbnail', false, [
+	'data-location' => 'landing-cover',
+	'class'         => 'landing__cover__img',
+] ); ?>
+```
+Après 
+```php
+<?php echo wp_get_attachment_image( $background_img, 'thumbnail', false, [
 	'data-location' => 'landing-cover',
 	'class'         => 'landing__cover__img',
 ] ); ?>
