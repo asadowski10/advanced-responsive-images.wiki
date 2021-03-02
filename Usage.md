@@ -1,7 +1,7 @@
 # Image à la UNE
 
 ```php
-<?php the_post_thumbnail(  'thumbnail' [
+<?php the_post_thumbnail(  'thumbnail', [
       'data-location' => 'landing-cover',
       'class'         => 'landing__cover__img',
 ] ); ?>
