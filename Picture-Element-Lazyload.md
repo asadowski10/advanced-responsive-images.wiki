@@ -48,6 +48,39 @@ Variables :
 - %%srcgif%% : applique le markup src suivant 'src="' . ARI_PIXEL . '"' // ARI_PIXEL est une constante correspondant à un pixel transparent 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
 - %%sources%% : remplace le contenu de la location définie ci-dessous
 
+## Fichier default-picture-caption.tpl
+
+Le fichier default-picture-caption.tpl permet de charger un markup différent lorsque vous souhaitez afficher une image avec une légende.
+
+```html
+<figure>
+<div class="placeholder-media">
+<noscript>
+    %%data-location%%
+    <img src="%%default_img%%" %%attributes%% />
+</noscript>
+<picture>
+    <!--[if IE 9]><video style="display: none"><![endif]-->
+
+    %%sources%%
+
+    <!--[if IE 9]></video><![endif]-->
+    <img %%srcgif%% %%attributes%%/>
+</picture>
+</div>
+<figcaption class="is-style-p-legend">%%caption%%</figcaption>
+</figure>
+```
+Variables : 
+
+- %%data-location%% : applique un commentaire html pour donner l'information sur la location donnée pour l'image
+- %%default_img%% : WordPress génère une image dont la taille est définie par l'attribut "img_base" pour la location donnée en mode NO JS
+- %%attributes%% : génère les balises alt et class de l'image
+- %%srcgif%% : applique le markup src suivant 'src="' . ARI_PIXEL . '"' // ARI_PIXEL est une constante correspondant à un pixel transparent 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
+- %%sources%% : remplace le contenu de la location définie ci-dessous
+- %%caption%% : récupère et affiche la légende contribuée sur l'image
+
+
 # 2 - Fichier pour une location
 
 Dans l'exemple tout en haut, nous avons nommé notre location "entry-article", de ce fait, il faudra créer un fichier entry-article.tpl au même niveau que le fichier default-picture.tpl afin d'y renseigner vos sources en fonction de vos breakpoints.
