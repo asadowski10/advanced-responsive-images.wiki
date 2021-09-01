@@ -31,5 +31,7 @@ Après
 'data-location' => 'landing-cover' : nom de votre location,
 'data-mode' => 'lazysize' : surcharge du mode général spécifiquement pour cette image,
 'data-tpl => 'picture-test' : surcharge du template par défaut pour cette image ( default-picture.tpl )
+'data-caption' => true : permet d'afficher la légende contribuée de l'image,
+'caption' => 'xxxx' : permet de surcharger la légende pour une image précise,
 ```
 
