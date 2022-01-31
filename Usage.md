@@ -33,5 +33,7 @@ Après
 'data-tpl => 'picture-test' : surcharge du template par défaut pour cette image ( default-picture.tpl )
 'data-caption' => true : permet d'afficher la légende contribuée de l'image,
 'caption' => 'xxxx' : permet de surcharger la légende pour une image précise,
+'placeholder' => false : permet de désactiver l'image placeholder par défaut et retourner une chaine html vide si aucune image n'est contribuée,
+'alt' => 'none' : permet de ne pas générer de balise alt pour l'accessibilité
 ```
 
